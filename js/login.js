@@ -4,13 +4,13 @@ const errorMessage = document.getElementById('error-message');
 loginForm.addEventListener('submit', (e) => {
     e.preventDefault();
 
-    const username = document.getElementById('username').value;
+    const identifier = document.getElementById('identifier').value;
     const password = document.getElementById('password').value;
 
-    if (login(username, password)) {
+    if (login(identifier, password)) {
         window.location.href = 'index.html';
     } else {
-        errorMessage.textContent = 'Invalid username or password.';
+        errorMessage.textContent = 'Invalid username/email or password.';
         errorMessage.style.display = 'block';
     }
 });

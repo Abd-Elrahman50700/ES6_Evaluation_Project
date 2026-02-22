@@ -12,10 +12,11 @@ function getUsers() {
 /**
  * Register a new user
  * @param {string} username 
+ * @param {string} email
  * @param {string} password 
  * @returns {boolean} - Success or failure
  */
-function register(username, password) {
+function register(username, email, password) {
     const users = getUsers();
 
     // Check if user already exists
@@ -23,23 +24,23 @@ function register(username, password) {
         return false;
     }
 
-    users.push({ username, password });
+    users.push({ username, email, password });
     localStorage.setItem(USERS_KEY, JSON.stringify(users));
     return true;
 }
 
 /**
  * Login a user
- * @param {string} username 
- * @param {string} password 
+ * @param {string} identifier - Username or email
+ * @param {string} password - User password
  * @returns {boolean} - Success or failure
  */
-function login(username, password) {
+function login(identifier, password) {
     const users = getUsers();
-    const user = users.find(u => u.username === username && u.password === password);
+    const user = users.find(u => (u.username === identifier || u.email === identifier) && u.password === password);
 
     if (user) {
-        localStorage.setItem(CURRENT_USER_KEY, JSON.stringify({ username: user.username }));
+        localStorage.setItem(CURRENT_USER_KEY, JSON.stringify({ username: user.username, email: user.email }));
         return true;
     }
     return false;
