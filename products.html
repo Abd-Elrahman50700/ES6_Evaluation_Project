@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Products | E-Shop</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">E-SHOP</a>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="products.html" class="nav-item" style="color: var(--primary-color);">Products</a>
+            <a href="cart.html" class="nav-item">Cart</a>
+        </nav>
+        <div class="nav-actions">
+            <span id="user-name"></span>
+            <a href="login.html" id="login-link" class="btn btn-outline">Login</a>
+            <button id="logout-btn" class="btn btn-outline" style="display: none;">Logout</button>
+            <a href="cart.html" class="btn btn-primary">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="margin-bottom: 2rem;">Global Collection</h1>
+
+        <div id="product-filters" class="filters">
+            <!-- Dynamically populated categories -->
+        </div>
+
+        <div id="product-list" class="grid">
+            <!-- Dynamically populated products -->
+        </div>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-simple">
+                <span class="footer-logo">E-SHOP</span>
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="cart.html">Cart</a>
+                    <a href="login.html">Account</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 E-SHOP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" title="Back to Top">
+        ↑
+    </button>
+
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

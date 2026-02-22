@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart | E-Shop</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header>
+        <a href="index.html" class="logo">E-SHOP</a>
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="products.html" class="nav-item">Products</a>
+            <a href="cart.html" class="nav-item" style="color: var(--primary-color);">Cart</a>
+        </nav>
+        <div class="nav-actions">
+            <span id="user-name"></span>
+            <a href="login.html" id="login-link" class="btn btn-outline">Login</a>
+            <button id="logout-btn" class="btn btn-outline" style="display: none;">Logout</button>
+            <a href="cart.html" class="btn btn-primary">Cart (<span id="cart-count">0</span>)</a>
+        </div>
+    </header>
+
+    <main class="container">
+        <h1 style="margin-bottom: 2rem;">Shopping Cart</h1>
+        <div class="cart-layout">
+            <div id="cart-items" class="cart-items-list">
+                <!-- Cart items will be injected here -->
+                <p>Your cart is empty.</p>
+            </div>
+            <div class="cart-summary-card">
+                <h3>Order Summary</h3>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="subtotal">$0.00</span>
+                </div>
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <span>Free</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Total</span>
+                    <span id="total">$0.00</span>
+                </div>
+                <button id="checkout-btn" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">Buy
+                    Now</button>
+                <button id="clear-cart-btn" class="btn btn-outline" style="width: 100%; margin-top: 0.5rem;">Clear
+                    Cart</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-simple">
+                <span class="footer-logo">E-SHOP</span>
+                <nav class="footer-nav">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="cart.html">Cart</a>
+                    <a href="login.html">Account</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 E-SHOP. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="js/auth.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/cart-ui.js"></script>
+</body>
+
+</html>
